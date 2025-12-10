@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Home{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+
+{% block content %}
+  <main>
+    <section class="content">
+      <h1>Welcome to Notes Management System</h1>
+      <p>Enter the details to manage your notes easily and securely.</p>
+
+      {% if notes %}
+           {%for note in notes %}
+
+          <br>{{note}}</br>
+
+      {%endfor%}
+
+      {% else %}
+          <p>No notes available.</p>
+      {% endif %}
+
+    </section>
+  </main>
+{% endblock %}
+,

@@ -1,0 +1,119 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #5691ea;
+  height: 70px;
+  padding: 0 40px;
+  box-shadow: 0 4px 10px rgba(239, 61, 61, 0.05);
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.6em;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  gap: 8px;
+  letter-spacing: 1px; /* uniform spacing */
+}
+
+.logo:hover {
+  text-decoration: none; /* prevent underline on hover too */
+}
+
+.divider {
+  width: 3px;
+  height: 50px;
+  margin-left: 20px;
+  background-color: #fff;
+  border-radius: 5px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  margin: 0 12px;
+  transition: 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #000;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+/* Footer base */
+footer {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 80px 20px;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 -4px 10px rgba(255, 255, 255, 0.05);
+}
+
+/* Footer layout: 4 columns */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+/* Column styling */
+.footer-column h2,
+.footer-column h3 {
+  color: #169729;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.footer-column p {
+  color: #ddd;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+/* Logo column */
+.footer-logo {
+  font-size: 1.6em;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Social icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0) invert(1);
+  transition: 0.3s ease;
+}
+
+.social-icons img:hover {
+  filter: invert(59%) sepia(96%) saturate(524%) hue-rotate(358deg) brightness(103%) contrast(101%);
+}
+
+/* Bottom copyright */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+  font-size: 0.9em;
+  color: #ccc;
+  letter-spacing: 0.5px;
+}
+

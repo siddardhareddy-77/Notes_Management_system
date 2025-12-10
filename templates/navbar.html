@@ -1,0 +1,12 @@
+<header>
+  <div class="logo-section">
+    <a href="{{ url_for('dashboard') }}" class="logo">Dashboard</a>
+  </div>
+
+  <nav class="navbar">
+    <span style="color:white; margin-right:15px;">
+      Hello  {{ session.get('username') }}
+    </span>
+    <a href="{{ url_for('logout') }}">Logout</a>
+  </nav>
+</header>
