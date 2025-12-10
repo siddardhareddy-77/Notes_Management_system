@@ -134,6 +134,7 @@ Click the link below to reset your password:
 This link will expire in 1 hour.
 
 - Notes Management System
+
 """
 
             send_email("Password Reset Request", email, body)
